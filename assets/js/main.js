@@ -1,4 +1,4 @@
-﻿
+
     const mobileMenu = document.getElementById('mobile-menu');
     const navMenu = document.getElementById('nav-menu');
     mobileMenu.addEventListener('click', () => navMenu.classList.toggle('show'));
@@ -47,4 +47,27 @@
             observer.observe(row);
         });
     })();
+
+    // --- SPONSOR MODAL LOGIC ---
+    const sponsorModal = document.getElementById('sponsor-modal');
+    const sponsorClose = document.getElementById('sponsor-close');
+
+    if (sponsorModal && sponsorClose) {
+        // Show the modal after a slight delay
+        setTimeout(() => {
+            sponsorModal.classList.add('show');
+        }, 3000); // Aparece despues de 3 segundos
+
+        // Close on 'X' click
+        sponsorClose.addEventListener('click', () => {
+            sponsorModal.classList.remove('show');
+        });
+
+        // Close on click outside the content
+        window.addEventListener('click', (e) => {
+            if (e.target === sponsorModal) {
+                sponsorModal.classList.remove('show');
+            }
+        });
+    }
 
