@@ -328,8 +328,9 @@
 
         /* PRECIOS */
         .pricing-section { background: var(--bg); position: relative; }
-        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+        .pricing-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
         .pricing-card {
+            flex: 1 1 280px; max-width: 360px;
             background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px;
             padding: 36px 28px; display: flex; flex-direction: column; position: relative;
             transition: transform .35s, border-color .35s, box-shadow .35s;
