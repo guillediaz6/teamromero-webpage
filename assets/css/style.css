@@ -326,6 +326,50 @@
         .ach-icon { width:34px; height:34px; border-radius:8px; background:var(--grad-green); display:flex; align-items:center; justify-content:center; font-size:.95rem; color:#fff; flex-shrink:0; }
         .ach-item span { font-size:.88rem; font-weight:500; color:rgba(255,255,255,.8); }
 
+        /* PRECIOS */
+        .pricing-section { background: var(--bg); position: relative; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+        .pricing-card {
+            background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px;
+            padding: 36px 28px; display: flex; flex-direction: column; position: relative;
+            transition: transform .35s, border-color .35s, box-shadow .35s;
+        }
+        .pricing-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35), 0 0 15px rgba(61, 190, 110, 0.15);
+        }
+        .pricing-card.featured {
+            border-color: rgba(255, 215, 0, 0.55);
+            background: linear-gradient(180deg, rgba(255, 215, 0, 0.06) 0%, rgba(255, 255, 255, 0.03) 100%);
+            box-shadow: 0 12px 35px rgba(255, 215, 0, 0.08);
+        }
+        .pricing-card.featured:hover {
+            border-color: var(--gold);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 215, 0, 0.2);
+        }
+        .pricing-badge {
+            position: absolute; top: -13px; right: 24px;
+            background: var(--grad-gold); color: #000;
+            font-size: 0.72rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;
+            padding: 5px 14px; border-radius: 50px;
+        }
+        .pricing-type {
+            font-size: 0.75rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+            color: var(--green-lt); margin-bottom: 8px;
+        }
+        .pricing-card h3 { font-size: 1.4rem; font-weight: 800; color: #fff; margin-bottom: 18px; }
+        .pricing-amount {
+            font-size: 3rem; font-weight: 900; line-height: 1; color: var(--gold);
+            margin-bottom: 24px; display: flex; align-items: baseline; gap: 4px;
+        }
+        .pricing-amount span { font-size: 1.8rem; font-weight: 800; }
+        .pricing-amount small { font-size: 0.9rem; font-weight: 400; color: rgba(255, 255, 255, 0.55); margin-left: 4px; }
+        .pricing-features { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; flex: 1; }
+        .pricing-features li { display: flex; align-items: center; gap: 10px; font-size: 0.92rem; color: rgba(255, 255, 255, 0.78); }
+        .pricing-features li i { color: var(--green-lt); font-size: 0.85rem; flex-shrink: 0; }
+        .pricing-card .btn { width: 100%; justify-content: center; }
+
         /* MERCHANDISING */
         .merch-section { background: rgba(0,0,0,0.3); }
         .merch-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 50px; }
